@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+EchoCore/.build/
+EchoCore/.swiftpm/
+PenPen.xcodeproj/
+DerivedData/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+DESIGN.md
